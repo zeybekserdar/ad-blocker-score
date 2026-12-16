@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:25:09.319Z",
+ "updated": "2026-12-16T05:18:54.168Z",
  "lists": [
   {
    "id": "light",
@@ -1407,7 +1407,7 @@
  "cnames": {
   "a.teads.tv": "teads.map.fastly.net",
   "aax.amazon-adsystem.com": "aax-dtb-cf.amazon-adsystem.com",
-  "acdn.adnxs.com": "prod.appnexus.map.fastly.net",
+  "acdn.adnxs.com": "cdn.adnxs.com.akamaized.net",
   "ads-api.tiktok.com": "ads-api.tiktok.com.edgekey.net",
   "ads-api.twitter.com": "s.twitter.com",
   "ads.linkedin.com": "mix-cdn.linkedin.com",
@@ -1493,18 +1493,18 @@
   "xp.apple.com": "xp.g.aaplimg.com"
  },
  "payloads": {
-  "https://analytics.tiktok.com/i18n/pixel/events.js": 1833,
-  "https://c.amazon-adsystem.com/aax2/apstag.js": 96269,
+  "https://analytics.tiktok.com/i18n/pixel/events.js": 1790,
+  "https://c.amazon-adsystem.com/aax2/apstag.js": 96458,
   "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js": 41778,
   "https://connect.facebook.net/en_US/fbevents.js": 102287,
   "https://mc.yandex.ru/metrika/tag.js": 70121,
-  "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js": 68838,
+  "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js": 68842,
   "https://sc-static.net/scevent.min.js": 25082,
-  "https://securepubads.g.doubleclick.net/tag/js/gpt.js": 39188,
+  "https://securepubads.g.doubleclick.net/tag/js/gpt.js": 39258,
   "https://snap.licdn.com/li.lms-analytics/insight.min.js": 21684,
   "https://static.ads-twitter.com/uwt.js": 19727,
   "https://static.criteo.net/js/ld/publishertag.js": 60880,
-  "https://widgets.outbrain.com/outbrain.js": 122230,
+  "https://widgets.outbrain.com/outbrain.js": 122231,
   "https://www.google-analytics.com/analytics.js": 52310
  }
 }
